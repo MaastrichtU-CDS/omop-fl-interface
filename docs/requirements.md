@@ -16,7 +16,7 @@
 | Status | Draft |
 | Author(s) | Johan van Soest |
 | Reviewers | [name, role] |
-| Sponsor / product owner | [name] |
+| Project | Health-AI |
 | Last updated | 2026-12-07 |
 
 ### 0.1 Change history
