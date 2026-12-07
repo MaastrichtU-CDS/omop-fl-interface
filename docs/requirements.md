@@ -157,11 +157,11 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A[Researcher requests archive of result set(s), with publication reference] --> B{Data steward approves?}
-    B -->|no| C[Request rejected with reason]
-    B -->|yes| D[Archive package created: Parquet + SQL + manifest + provenance + checksums]
-    D --> E[Stored immutably in archive storage]
-    E --> F[Archive ID + checksum returned for citation]
+    A["Researcher requests archive of result set(s), with publication reference"] --> B{"Data steward approves?"}
+    B -->|no| C["Request rejected with reason"]
+    B -->|yes| D["Archive package created: Parquet + SQL + manifest + provenance + checksums"]
+    D --> E["Stored immutably in archive storage"]
+    E --> F["Archive ID + checksum returned for citation"]
 ```
 
 ### 2.4 Constraints
